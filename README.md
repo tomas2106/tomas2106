@@ -78,7 +78,7 @@
   - 📋 Control de órdenes de trabajo, inventario de repuestos y trazabilidad del estado de reparación en tiempo real.
   - ⚙️ Arquitectura desacoplada entre interfaz web y backend empresarial mediante **API REST**.
 - **Tecnologías:** `React` • `Java` • `Spring Boot` • `API REST` • `SQL`
-- **Enlaces:** [![Repositorio](https://img.shields.io/badge/Código_Fuente-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tomas2106/mechanicsoft-test)
+- **Enlaces:** [![Demo en Vivo](https://img.shields.io/badge/🌐_Demo_en_Vivo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mechanicsoft.vercel.app/)[![Repositorio](https://img.shields.io/badge/Código_Fuente-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tomas2106/mechanicsoft-test)
 
 ---
 
