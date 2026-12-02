@@ -66,7 +66,7 @@
   - 🖼️ Protección de muestras con **marca de agua dinámica** y carga masiva directa a **Cloudinary** conservando nomenclatura original.
   - 🛒 Cálculo automático de paquetes/adicionales y generación de pedidos estructurados vía **WhatsApp**.
 - **Tecnologías:** `React` • `Vite` • `Tailwind CSS` • `Django REST Framework` • `PostgreSQL` • `Cloudinary`
-- **Enlaces:** [![Demo en Vivo](https://img.shields.io/badge/🌐_Demo_en_Vivo-000000?style=flat-square&logo=vercel&logoColor=white)](https://photo-delivery-platform.vercel.app) [![Repositorio](https://img.shields.io/badge/Código_Fuente-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tomas2106/Photo-delivery-platform)
+- **Enlaces:** [![Demo en Vivo](https://img.shields.io/badge/🌐_Demo_en_Vivo-000000?style=flat-square&logo=vercel&logoColor=white)](https://photo-delivery-platform.vercel.app) 
 
 ---
 
@@ -78,7 +78,7 @@
   - 📋 Control de órdenes de trabajo, inventario de repuestos y trazabilidad del estado de reparación en tiempo real.
   - ⚙️ Arquitectura desacoplada entre interfaz web y backend empresarial mediante **API REST**.
 - **Tecnologías:** `React` • `Java` • `Spring Boot` • `API REST` • `SQL`
-- **Enlaces:** [![Demo en Vivo](https://img.shields.io/badge/🌐_Demo_en_Vivo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mechanicsoft.vercel.app/)[![Repositorio](https://img.shields.io/badge/Código_Fuente-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/tomas2106/mechanicsoft-test)
+- **Enlaces:** [![Demo en Vivo](https://img.shields.io/badge/🌐_Demo_en_Vivo-000000?style=flat-square&logo=vercel&logoColor=white)](https://mechanicsoft.vercel.app/)
 
 ---
 
